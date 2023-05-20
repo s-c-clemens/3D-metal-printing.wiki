@@ -15,10 +15,18 @@ The location of the Numpy array origin is actually in the upper-left, so when th
 
 ![Final_Images](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/7ae4101f-8f56-42a2-80ad-4f842ad136c8)
 
-Here we cycle through various increasing wavelengths to show the radial distortion increases to a point. Note the location of the white "X" mark has changed to the bottom-right. The outward "barrel" distortion occurs because of the refraction of the rays at the corner points is different than that of the sides. The center four boxes exhibit an inward "pincushion" distortion which is not expected, and we have yet to determine the cause.
+Here we cycle through various increasing wavelengths to show the radial distortion increases to a point. Note the location of the white "X" mark has changed to the bottom-right. The outward "barrel" distortion occurs because of the refraction of the rays at the corner points is different than that of the sides. The center four boxes exhibit an inward "pincushion" distortion which is not expected, and we have yet to determine the cause. As the wavelength increases in size, the final image gets smaller, because the refractive index of UV light for these media is rather high, so the image converges faster at lower wavelengths than higher ones.
+
 
 ### Depicted Ray Tracing
 
 ![Ray_Traving_YZ_365nm](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/89295157-8352-49eb-b7ea-1928a1d85685)
 
-This is a sample raytracing graph of the YZ plane with the predicted focal point. The lens doublet converges the rays to a point not too far from the edge of the lens.
+This is a sample ray tracing graph of the YZ plane with the predicted focal point. The lens doublet converges the rays to a point not too far from the edge of the lens.
+
+
+### Focal Point Approximation
+
+![Focal_Points](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/dfcb4449-f255-42b0-8c62-53af893da504)
+
+This graph is a plot of the predicted focal points from the wavelengths of 365 nm, 405 nm, 436 nm, 488 nm, 707nm, and 1064 nm. The first three wavelengths show a steep increase in focal length, but the latter three show minimal difference in wavelength. This achromatic doublet made by Thorlabs shows good theoretical results for the targeted wavelengths of 488 nm, 707 nm, and 1064 nm which agrees with their website claims. However, this theoretical plot does agree with our suspicion that chromatic aberration still occurs closer to the UV range.
