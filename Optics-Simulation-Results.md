@@ -20,9 +20,9 @@ Here we cycle through various increasing wavelengths to show the radial distorti
 
 ### Depicted Ray Tracing
 
-![Ray_Traving_YZ_365nm](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/89295157-8352-49eb-b7ea-1928a1d85685)
+![Ray_Traving_YZ_365nm](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/ed2c4f64-9bb5-4d17-b810-e23d9812b89b)
 
-This is a sample ray tracing graph of the YZ plane with the predicted focal point. The lens doublet converges the rays to a point not too far from the edge of the lens.
+This is a sample ray tracing graph of the YZ plane with the predicted focal point shown. The lens doublet converges the rays to a point not too far from the edge of the lens.
 
 
 ### Focal Point Approximation
