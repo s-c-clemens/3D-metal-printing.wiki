@@ -43,3 +43,6 @@ From $\theta_d$ we can determine $d_z$ and $d_r$. These are added or subtracted 
 ### Step 10
 ![Lens Refraction](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/c796496d-a96f-4980-8cf7-bcf104d7b2bf)
 We repeat steps 4 through 9 for the second lens, and once we have all the surface points on the right side of lens 2 we determine the image created at a distance L2 from the lens. We iterate all steps through each of the million or so pixels to plot them as they go along each surface and the final location.
+
+### Credit
+This process and these scripts were created by Scott Clemens and Eric Everett for a final project in PHY 432 at Arizona State University.
