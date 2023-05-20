@@ -1,1 +1,0 @@
-Credit goes to Scott Clemens and Eric Everett
