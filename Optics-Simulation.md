@@ -7,7 +7,7 @@ To simulate the pixel locations, the center of each micromirror was considered t
 ### Step 1
 ![Step 1](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/8ff1f31e-59c0-412f-a4a2-06d7bc9351ee)
 
-Determine (x, y, z) coordinates of point $P$.
+Determine (x, y, z) coordinates of point $P$. The x and y locations are known as the pixel x and y locations in the DMD array, as we have stated that assumption above. The z location is determined by manipulating the sphere equation as follows: $z = L - \sqrt{R_1^2 - x^2 - y^2} + R_1$
 
 ### Step 2
 ![Step 2](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/0ac4dae2-b0c4-487c-9113-689dca36da81)
@@ -17,12 +17,12 @@ Construct vector $\vec{r_P}$ that goes from the z-axis at point $z = L + t_{c1} 
 ### Step 3
 ![Step 3](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/9d57487f-cf6e-4dec-a07a-244b2f0e6308)
 
-Distance $R_2$ from the z-axis to the surface of the right-side of the lens is known (blue) since it's radius 2.
+Distance $R_2$ from the z-axis point to the surface of the right-side of the lens (blue) is known for all points since it's radius 2.
 
 ### Step 4
 ![Step 4](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/72cdc49a-1a84-491f-8375-2a0bf1eb0a59)
 
-Calculate angle $\theta_2$ using Snell's Law given the refractive indices of air and the lens material (green).
+Calculate angle $\theta_2$ using Snell's Law given the refractive indices of air and the lens material (green) at a given wavelength.
 
 ### Step 5
 ![Step 5](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/761cf3b1-f022-4018-b9ed-6c3306119073)
@@ -37,7 +37,7 @@ Calculate angle $\theta_R = \theta_2 + \theta_P$ (green).
 ### Step 7
 ![Step 7](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/afbf0f53-df00-48ca-9130-b34a53daa94c)
 
-Calculate distance $d$ that the ray travels using the [Law of Sines](https://en.wikipedia.org/wiki/Law_of_sines) given side $R_2$, side $|\vec{r_P}|$, and angle $\theta_R$ (SSA). [Fermat's Principle](https://en.wikipedia.org/wiki/Fermat%27s_principle) tells us that all three sides will reside on the same plane, which is why we can use the given angle $\theta_R$.
+Calculate distance $d$ that the ray travels using the [Law of Sines](https://en.wikipedia.org/wiki/Law_of_sines) given side $R_2$, side $|\vec{r_P}|$, and angle $\theta_R$ (S-S-A method). [Fermat's Principle](https://en.wikipedia.org/wiki/Fermat%27s_principle) tells us that all three sides will reside on the same plane of incidence, which is why we can use the given angle $\theta_R$.
 
 ### Step 8
 ![Step 8](https://github.com/s-c-clemens/3D-metal-printing/assets/31865398/219720e0-2bbc-43f5-bfdb-e192ce5d4364)
